@@ -1,0 +1,108 @@
+{
+  "id": "new-swift-2026",
+  "title": "New Swift 2026 — Variant Walkthrough",
+  "category": "model-launch",
+  "estimatedMinutes": 8,
+  "summary": "Variants, key features, and target customer for the 2026 Swift refresh.",
+  "avatar": {
+    "presenter": "amy-Aq6OmGZnMt",
+    "voice": "en-IN-NeerjaNeural"
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "slide": {
+        "title": "New Swift 2026 — At a Glance",
+        "bullets": [
+          "All-new Z-Series 1.2L DualJet engine, 25.75 km/l ARAI",
+          "Four variants: LXi, VXi, ZXi, ZXi+",
+          "Refreshed front fascia, LED projector headlamps",
+          "Standard 6 airbags across the range"
+        ]
+      },
+      "script": "Hello, and welcome to your training on the New Swift 2026. In this short session we will walk through the variants, the key features that customers care about, and a few selling points unique to this refresh. Please stay focused on the screen, and we will check in with a quick question along the way.",
+      "checkpoints": [
+        {
+          "atSec": 18,
+          "type": "mcq",
+          "q": "How many airbags are standard across all New Swift 2026 variants?",
+          "options": ["2", "4", "6", "8"],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "variants",
+      "slide": {
+        "title": "Variant Lineup",
+        "bullets": [
+          "LXi — entry, manual AC, projector halogens",
+          "VXi — auto AC, body-colour handles, rear power windows",
+          "ZXi — 9-inch SmartPlay Pro+, cruise control, alloys",
+          "ZXi+ — leatherette, 360° camera, head-up display"
+        ]
+      },
+      "script": "The Swift 2026 comes in four trims. The LXi is the entry point and now includes six airbags and ABS as standard. The VXi adds creature comforts like automatic air conditioning. The ZXi is the volume seller, with a nine-inch infotainment system and cruise control. And the top ZXi-plus adds the 360 degree camera and head-up display that customers ask about most often.",
+      "checkpoints": [
+        {
+          "atSec": 22,
+          "type": "mcq",
+          "q": "Which variant introduces the 360-degree camera?",
+          "options": ["LXi", "VXi", "ZXi", "ZXi+"],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "id": "selling-points",
+      "slide": {
+        "title": "Key Selling Points",
+        "bullets": [
+          "Best-in-class mileage of 25.75 km/l",
+          "Idle Start-Stop now standard from VXi onwards",
+          "5-star Bharat NCAP target rating",
+          "Arena network — pan-India service"
+        ]
+      },
+      "script": "When customers compare the Swift against rivals, lead with mileage, safety, and our service network. The 25.75 kilometers per liter ARAI figure is best in class. Idle start-stop is standard from VXi onwards, which is a story competitors cannot match at this price point. And the Bharat NCAP target rating is five stars. Thank you for your attention — that is the end of this module.",
+      "checkpoints": [
+        {
+          "atSec": 15,
+          "type": "attentiveness",
+          "q": "Are you still with me? Tap Yes to finish the module."
+        }
+      ]
+    }
+  ],
+  "proctoring": {
+    "thresholds": {
+      "lookAwaySeconds": 3,
+      "headYawDeg": 30,
+      "gazeYawDeg": 25,
+      "noFaceSeconds": 2,
+      "maxMultiFace": 1
+    }
+  },
+  "faq": [
+    {
+      "q": "How many airbags does the Swift have?",
+      "keywords": ["airbag", "safety", "airbags"],
+      "a": "Six airbags are standard across the entire Swift 2026 range, even on the LXi."
+    },
+    {
+      "q": "What is the mileage?",
+      "keywords": ["mileage", "kmpl", "fuel", "economy"],
+      "a": "The ARAI-certified mileage is 25.75 kilometers per liter, which is best in class for the segment."
+    },
+    {
+      "q": "Which variant has the 360 degree camera?",
+      "keywords": ["360", "camera", "variant", "top"],
+      "a": "The 360-degree camera comes on the top ZXi-plus variant, along with the head-up display."
+    },
+    {
+      "q": "What is the safety rating?",
+      "keywords": ["safety", "rating", "ncap", "stars"],
+      "a": "The Swift 2026 targets a 5-star Bharat NCAP rating."
+    }
+  ]
+}

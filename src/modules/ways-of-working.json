@@ -1,0 +1,163 @@
+{
+  "id": "ways-of-working",
+  "title": "MSIL Showroom — Ways of Working",
+  "category": "process",
+  "estimatedMinutes": 10,
+  "summary": "How we welcome customers, run the daily floor, and follow up — the MSIL Arena way.",
+  "avatar": {
+    "presenter": "amy-Aq6OmGZnMt",
+    "voice": "en-IN-NeerjaNeural"
+  },
+  "sections": [
+    {
+      "id": "daily-startup",
+      "slide": {
+        "title": "1. The Daily Start-Up Routine",
+        "bullets": [
+          "8:45 AM — sales huddle with showroom manager",
+          "Review yesterday's bookings, deliveries, and follow-ups",
+          "Confirm today's appointments and test-drive slots",
+          "Quick 5S check of your assigned car — clean, fueled, key-tagged"
+        ]
+      },
+      "script": "Welcome to the Ways of Working module. Before we get into customer interactions, let us talk about how the day begins on the showroom floor. Every morning at eight forty five, we have a fifteen minute sales huddle led by the showroom manager. In this huddle we review yesterday's numbers, today's appointments, and the test drive schedule. After the huddle, please do a quick 5S check of your assigned display car. It should be clean, fueled at least to one quarter, and the key tag should be in place. This small habit signals professionalism to every customer who walks in.",
+      "checkpoints": [
+        {
+          "atSec": 20,
+          "type": "mcq",
+          "q": "What time does the daily sales huddle start?",
+          "options": ["8:00 AM", "8:30 AM", "8:45 AM", "9:15 AM"],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "customer-welcome",
+      "slide": {
+        "title": "2. Welcoming the Customer — First 90 Seconds",
+        "bullets": [
+          "Greet within 10 seconds of entry, with a smile",
+          "Offer water; never lead with a sales pitch",
+          "Listen first — open questions, not closed",
+          "Note the customer's name and use it in the conversation"
+        ]
+      },
+      "script": "The first ninety seconds with a customer set the tone for the entire visit. You must greet them within ten seconds of their entry, with a smile and eye contact. Offer water before anything else. Please remember — do not lead with a sales pitch. Instead, ask open questions like, what brings you to the showroom today, or, which car are you currently driving. Once you know their name, use it at least three times during the conversation. People feel heard when they hear their own name.",
+      "checkpoints": [
+        {
+          "atSec": 22,
+          "type": "mcq",
+          "q": "Within how many seconds should a customer be greeted on entry?",
+          "options": ["5 seconds", "10 seconds", "30 seconds", "1 minute"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "test-drive",
+      "slide": {
+        "title": "3. The Test Drive — Our Differentiator",
+        "bullets": [
+          "Pre-route planned: 6–8 km, includes one stop-and-go zone",
+          "Customer drives, you co-drive — never reverse the order",
+          "Highlight 3 features mid-drive, not all at once",
+          "Take a photo of the customer with the car (with permission)"
+        ]
+      },
+      "script": "The test drive is where ninety percent of the buying decision is made. We have a standard six to eight kilometer route that includes one stop and go zone, so the customer can feel the AGS or idle start stop. The customer must drive, with you in the passenger seat — never the other way around. While driving, highlight only three features mid-drive, not all of them. Too much information overwhelms. At the end, with permission, please take a photo of the customer behind the wheel. This photo is gold for the follow up message.",
+      "checkpoints": [
+        {
+          "atSec": 18,
+          "type": "mcq",
+          "q": "How many features should you highlight during a test drive?",
+          "options": ["As many as possible", "Three", "Only one", "Whatever the customer asks"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "follow-up",
+      "slide": {
+        "title": "4. Follow-Up Discipline",
+        "bullets": [
+          "Same-day WhatsApp with the test-drive photo",
+          "Day 2: call to answer questions, never to push",
+          "Day 5: send the variant comparison PDF",
+          "Day 10: festive offer reminder or invite for second visit",
+          "All touches logged in DMS — no exceptions"
+        ]
+      },
+      "script": "Follow up is the part most salesmen get wrong, and it is where we win. On the same day of the visit, send a WhatsApp message with the test drive photo and a short note. On day two, call to answer any questions, but never to push for a booking. On day five, share the variant comparison PDF over WhatsApp. On day ten, reach out with a festive offer or invite them for a second visit. Every single touch must be logged in the dealer management system, without exception. If it is not in DMS, it did not happen.",
+      "checkpoints": [
+        {
+          "atSec": 22,
+          "type": "mcq",
+          "q": "When is the test-drive photo shared with the customer?",
+          "options": ["Same day", "Day 2", "Day 5", "After booking"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "wrap",
+      "slide": {
+        "title": "5. Closing Thought",
+        "bullets": [
+          "Customer-first, not car-first",
+          "Listen twice, speak once",
+          "Every visit logged, every promise kept",
+          "Be a trusted advisor, not a salesman"
+        ]
+      },
+      "script": "To summarise our ways of working — be customer first, not car first. Listen twice and speak once. Log every visit and keep every promise. If you do these four things consistently, you will not be a salesman. You will be a trusted advisor, and customers will keep coming back to you, and they will send their friends and family also. That is the MSIL Arena way. Thank you for your attention today.",
+      "checkpoints": [
+        {
+          "atSec": 18,
+          "type": "attentiveness",
+          "q": "Still with me? Tap Yes to complete the module."
+        }
+      ]
+    }
+  ],
+  "proctoring": {
+    "thresholds": {
+      "lookAwaySeconds": 4,
+      "headYawDeg": 32,
+      "gazeYawDeg": 28,
+      "noFaceSeconds": 3,
+      "maxMultiFace": 1
+    }
+  },
+  "faq": [
+    {
+      "q": "What time does the morning huddle start?",
+      "keywords": ["huddle", "morning", "start", "time", "8:45"],
+      "a": "The daily sales huddle starts at 8:45 AM, led by the showroom manager."
+    },
+    {
+      "q": "How should I greet a customer?",
+      "keywords": ["greet", "welcome", "customer", "first", "smile"],
+      "a": "Greet the customer within 10 seconds of entry, with a smile and eye contact. Offer water before anything else, and do not lead with a sales pitch."
+    },
+    {
+      "q": "How long should the test drive be?",
+      "keywords": ["test drive", "route", "kilometers", "duration", "long"],
+      "a": "The standard route is 6 to 8 kilometers, including one stop-and-go zone so the customer can feel features like idle start-stop."
+    },
+    {
+      "q": "How many features should I show during the test drive?",
+      "keywords": ["features", "highlight", "test drive", "show"],
+      "a": "Highlight only three features mid-drive. More than that overwhelms the customer."
+    },
+    {
+      "q": "When should I follow up with the customer?",
+      "keywords": ["follow up", "follow-up", "whatsapp", "call", "day"],
+      "a": "Same-day WhatsApp with the test-drive photo, day 2 call, day 5 variant comparison PDF, day 10 festive offer. Log every touch in DMS."
+    },
+    {
+      "q": "Do I have to log everything in DMS?",
+      "keywords": ["dms", "log", "system", "record"],
+      "a": "Yes, without exception. If a follow-up is not in DMS, it did not happen."
+    }
+  ]
+}

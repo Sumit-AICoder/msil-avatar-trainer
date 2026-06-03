@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Background: professional deep charcoal with subtle gradient -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#1c2b3a"/>
+      <stop offset="100%" stop-color="#0e1822"/>
+    </linearGradient>
+    <radialGradient id="bgSpot" cx="38%" cy="30%" r="55%">
+      <stop offset="0%"   stop-color="rgba(100,140,180,0.12)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0)"/>
+    </radialGradient>
+
+    <!-- Skin -->
+    <linearGradient id="skin" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%"   stop-color="#f2c89b"/>
+      <stop offset="100%" stop-color="#d99e72"/>
+    </linearGradient>
+    <linearGradient id="skinSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="rgba(0,0,0,0)"/>
+      <stop offset="100%" stop-color="rgba(40,20,8,0.18)"/>
+    </linearGradient>
+
+    <!-- Hair — deep black with subtle sheen -->
+    <linearGradient id="hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%"   stop-color="#1c1209"/>
+      <stop offset="40%"  stop-color="#241710"/>
+      <stop offset="100%" stop-color="#0e0905"/>
+    </linearGradient>
+
+    <!-- Blazer — deep navy charcoal, crisp -->
+    <linearGradient id="blazer" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%"   stop-color="#1e2d50"/>
+      <stop offset="100%" stop-color="#0d1830"/>
+    </linearGradient>
+    <linearGradient id="blazerLight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="rgba(255,255,255,0.07)"/>
+      <stop offset="50%"  stop-color="rgba(255,255,255,0)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.2)"/>
+    </linearGradient>
+
+    <!-- Shirt — crisp white -->
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e8eef8"/>
+    </linearGradient>
+
+    <!-- Subtle vignette -->
+    <radialGradient id="vig" cx="50%" cy="50%" r="72%">
+      <stop offset="55%"  stop-color="rgba(0,0,0,0)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.55)"/>
+    </radialGradient>
+
+    <!-- Glasses frame: slim gunmetal -->
+    <linearGradient id="glassFrame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#8a8fa0"/>
+      <stop offset="100%" stop-color="#5a5e6e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#bgSpot)"/>
+  <!-- subtle grid lines for office/corporate feel -->
+  <line x1="0" y1="0" x2="800" y2="500" stroke="rgba(255,255,255,0.015)" stroke-width="1"/>
+  <line x1="800" y1="0" x2="0" y2="500" stroke="rgba(255,255,255,0.015)" stroke-width="1"/>
+
+  <g transform="translate(0,10)">
+
+    <!-- ===== Neck ===== -->
+    <path d="M 372 290 Q 400 322, 428 290 L 430 342 Q 400 355, 370 342 Z"
+          fill="url(#skin)"/>
+    <path d="M 400 315 Q 400 340, 400 354" stroke="rgba(0,0,0,0.1)" stroke-width="1.5" fill="none"/>
+
+    <!-- ===== Torso — shirt visible at center ===== -->
+    <path d="M 362 330 L 400 374 L 438 330 L 456 355 L 456 430 L 344 430 L 344 355 Z"
+          fill="url(#shirt)"/>
+    <!-- shirt collar detail -->
+    <path d="M 376 328 L 400 368 L 424 328 L 416 344 L 400 380 L 384 344 Z"
+          fill="#d0daea"/>
+
+    <!-- ===== Blazer body ===== -->
+    <path d="M 195 500
+             C 198 408, 245 362, 315 346
+             L 362 340
+             L 400 390
+             L 438 340
+             L 485 346
+             C 555 362, 602 408, 605 500 Z"
+          fill="url(#blazer)"/>
+    <path d="M 195 500
+             C 198 408, 245 362, 315 346
+             L 362 340
+             L 400 390
+             L 438 340
+             L 485 346
+             C 555 362, 602 408, 605 500 Z"
+          fill="url(#blazerLight)"/>
+
+    <!-- Lapels — crisp and sharp -->
+    <path d="M 315 346 L 362 340 L 400 390 L 358 422 L 296 452 Z" fill="#0b1734"/>
+    <path d="M 485 346 L 438 340 L 400 390 L 442 422 L 504 452 Z" fill="#0b1734"/>
+    <!-- lapel edge highlights -->
+    <path d="M 322 356 L 360 352 L 390 390" stroke="rgba(255,255,255,0.12)" stroke-width="1.5" fill="none"/>
+    <path d="M 478 356 L 440 352 L 410 390" stroke="rgba(255,255,255,0.12)" stroke-width="1.5" fill="none"/>
+
+    <!-- ===== Arms: folded/clasped at front — authoritative stance ===== -->
+    <!-- Right arm (behind) -->
+    <path d="M 555 374
+             C 598 408, 588 462, 535 476
+             L 418 468
+             C 400 462, 396 452, 408 442
+             L 540 410 Z"
+          fill="url(#blazer)"/>
+    <!-- Right hand -->
+    <ellipse cx="396" cy="451" rx="21" ry="13" fill="url(#skin)" transform="rotate(-7 396 451)"/>
+    <!-- Left arm (front) -->
+    <path d="M 245 374
+             C 202 408, 212 472, 265 482
+             L 402 476
+             C 422 470, 422 456, 408 448
+             L 268 410 Z"
+          fill="url(#blazer)"/>
+    <!-- Left hand -->
+    <ellipse cx="410" cy="460" rx="23" ry="14" fill="url(#skin)" transform="rotate(7 410 460)"/>
+    <!-- Subtle fold shadow between arms -->
+    <path d="M 396 445 Q 405 455, 414 448" stroke="rgba(0,0,0,0.2)" stroke-width="2" fill="none"/>
+
+    <!-- ===== Head ===== -->
+    <path d="M 316 218
+             C 316 136, 484 136, 484 218
+             C 484 286, 460 318, 400 320
+             C 340 318, 316 286, 316 218 Z"
+          fill="url(#skin)"/>
+    <!-- Side shading -->
+    <path d="M 400 142 C 470 148, 484 182, 484 218 C 484 286, 460 318, 400 320 Z"
+          fill="url(#skinSide)"/>
+
+    <!-- Ears (small, neat) -->
+    <ellipse cx="314" cy="228" rx="11" ry="16" fill="url(#skin)"/>
+    <ellipse cx="486" cy="228" rx="11" ry="16" fill="url(#skin)"/>
+    <!-- ear detail -->
+    <path d="M 317 222 Q 312 228, 317 234" stroke="rgba(100,60,30,0.2)" stroke-width="1.5" fill="none"/>
+    <path d="M 483 222 Q 488 228, 483 234" stroke="rgba(100,60,30,0.2)" stroke-width="1.5" fill="none"/>
+
+    <!-- ===== Hair — sleek professional bun / neat updo ===== -->
+    <!-- Main scalp coverage -->
+    <path d="M 316 215
+             C 318 130, 378 90, 400 90
+             C 422 90, 482 130, 484 215
+             C 472 170, 448 155, 420 158
+             C 410 152, 390 152, 380 158
+             C 352 155, 328 170, 316 215 Z"
+          fill="url(#hair)"/>
+    <!-- Bun at back-top — professional updo -->
+    <ellipse cx="400" cy="92" rx="38" ry="28" fill="url(#hair)"/>
+    <ellipse cx="400" cy="88" rx="32" ry="22" fill="#1c1209"/>
+    <!-- bun highlight -->
+    <path d="M 374 80 Q 400 72, 426 80" stroke="rgba(255,255,255,0.16)" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <!-- neat side part lines -->
+    <path d="M 380 155 C 365 170, 340 190, 328 212" stroke="#0e0905" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M 420 155 C 435 170, 460 190, 472 212" stroke="#0e0905" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <!-- hairline clean edge -->
+    <path d="M 328 212 C 335 175, 365 152, 400 150 C 435 152, 465 175, 472 212"
+          stroke="rgba(14,9,5,0.85)" stroke-width="3" fill="none"/>
+    <!-- subtle sheen on top -->
+    <path d="M 362 118 C 380 108, 420 108, 438 118" stroke="rgba(255,255,255,0.15)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+    <!-- ===== Eyebrows — well-groomed, arched ===== -->
+    <path d="M 340 220 Q 355 211, 376 218" stroke="#1a0f08" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+    <path d="M 424 218 Q 445 211, 460 220" stroke="#1a0f08" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+    <!-- brow base shading -->
+    <path d="M 341 222 Q 356 214, 375 220" stroke="rgba(80,40,20,0.25)" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M 425 220 Q 444 214, 459 222" stroke="rgba(80,40,20,0.25)" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+    <!-- ===== Eyes — composed and professional ===== -->
+    <g>
+      <!-- Eye shape: almond -->
+      <path d="M 340 244 Q 360 232, 380 244 Q 360 256, 340 244 Z" fill="#f8f8f8"/>
+      <path d="M 420 244 Q 440 232, 460 244 Q 440 256, 420 244 Z" fill="#f8f8f8"/>
+      <!-- Irises — deep brown -->
+      <circle cx="360" cy="244" r="9" fill="#2e1c0e"/>
+      <circle cx="440" cy="244" r="9" fill="#2e1c0e"/>
+      <!-- Pupils -->
+      <circle cx="360" cy="244" r="5" fill="#0a0600"/>
+      <circle cx="440" cy="244" r="5" fill="#0a0600"/>
+      <!-- Catchlight — single, crisp -->
+      <circle cx="363" cy="240" r="2.2" fill="#ffffff"/>
+      <circle cx="443" cy="240" r="2.2" fill="#ffffff"/>
+      <!-- Upper lash line — clean, thin -->
+      <path d="M 340 244 Q 360 232, 380 244" stroke="#0a0600" stroke-width="2.2" fill="none"/>
+      <path d="M 420 244 Q 440 232, 460 244" stroke="#0a0600" stroke-width="2.2" fill="none"/>
+      <!-- Lower lash — subtle -->
+      <path d="M 342 245 Q 360 254, 378 245" stroke="rgba(10,6,0,0.35)" stroke-width="1.2" fill="none"/>
+      <path d="M 422 245 Q 440 254, 458 245" stroke="rgba(10,6,0,0.35)" stroke-width="1.2" fill="none"/>
+      <!-- Blink animation — natural, slower -->
+      <path d="M 340 244 Q 360 232, 380 244" fill="url(#skin)">
+        <animate attributeName="d"
+          values="M 340 244 Q 360 232, 380 244;M 340 244 Q 360 232, 380 244;M 340 244 Q 360 244, 380 244;M 340 244 Q 360 232, 380 244"
+          keyTimes="0;0.88;0.92;1" dur="6s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 420 244 Q 440 232, 460 244" fill="url(#skin)">
+        <animate attributeName="d"
+          values="M 420 244 Q 440 232, 460 244;M 420 244 Q 440 232, 460 244;M 420 244 Q 440 244, 460 244;M 420 244 Q 440 232, 460 244"
+          keyTimes="0;0.88;0.92;1" dur="6s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- ===== Glasses — slim rectangular frames, gunmetal ===== -->
+    <g fill="none" stroke="url(#glassFrame)" stroke-width="2.5">
+      <!-- left lens rectangular -->
+      <rect x="335" y="230" width="50" height="28" rx="6" ry="6"/>
+      <!-- right lens -->
+      <rect x="415" y="230" width="50" height="28" rx="6" ry="6"/>
+      <!-- bridge -->
+      <path d="M 385 243 Q 400 238, 415 243"/>
+      <!-- temples -->
+      <path d="M 335 243 L 316 234"/>
+      <path d="M 465 243 L 484 234"/>
+    </g>
+    <!-- Lens subtle reflection -->
+    <path d="M 340 236 Q 352 230, 364 236" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <path d="M 420 236 Q 432 230, 444 236" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+
+    <!-- ===== Nose — refined ===== -->
+    <path d="M 400 256 Q 395 278, 390 290 Q 400 296, 410 290 Q 405 278, 400 256"
+          fill="none" stroke="rgba(80,40,20,0.3)" stroke-width="1.8" stroke-linecap="round"/>
+    <!-- nostril suggestion -->
+    <ellipse cx="393" cy="290" rx="5" ry="3.5" fill="rgba(80,40,20,0.15)"/>
+    <ellipse cx="407" cy="290" rx="5" ry="3.5" fill="rgba(80,40,20,0.15)"/>
+
+    <!-- ===== Mouth — composed, professional slight smile ===== -->
+    <g>
+      <!-- upper lip — natural shape -->
+      <path d="M 376 306 Q 388 300, 400 304 Q 412 300, 424 306 Q 412 310, 400 310 Q 388 310, 376 306 Z"
+            fill="#b8506a"/>
+      <!-- lower lip -->
+      <path d="M 378 308 Q 400 320, 422 308 Q 411 316, 400 316 Q 389 316, 378 308 Z"
+            fill="#c8627c"/>
+      <!-- mouth line — composed smile, not wide -->
+      <path d="M 380 308 Q 400 312, 420 308" stroke="rgba(100,35,50,0.55)" stroke-width="1.2" fill="none"/>
+      <!-- subtle corners -->
+      <circle cx="378" cy="308" r="2" fill="#b8506a" opacity="0.6"/>
+      <circle cx="422" cy="308" r="2" fill="#b8506a" opacity="0.6"/>
+    </g>
+
+  </g>
+
+  <!-- Vignette for polish -->
+  <rect width="800" height="500" fill="url(#vig)"/>
+</svg>

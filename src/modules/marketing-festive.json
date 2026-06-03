@@ -1,0 +1,81 @@
+{
+  "id": "marketing-festive",
+  "title": "Festive Season 2026 — Marketing Programs",
+  "category": "marketing",
+  "estimatedMinutes": 6,
+  "summary": "Customer offers, finance schemes, and exchange bonus for the Diwali campaign.",
+  "avatar": {
+    "presenter": "amy-Aq6OmGZnMt",
+    "voice": "en-IN-NeerjaNeural"
+  },
+  "sections": [
+    {
+      "id": "offers",
+      "slide": {
+        "title": "Diwali 2026 Customer Offers",
+        "bullets": [
+          "Cash discount up to ₹40,000 on Arena models",
+          "Exchange bonus ₹25,000 (any car, any make)",
+          "Corporate discount ₹5,000 on production of ID",
+          "0.99% special finance rate via MSFL"
+        ]
+      },
+      "script": "Welcome to the Diwali 2026 marketing brief. This festive season we have four stackable offers: a cash discount of up to forty thousand rupees on Arena models, a twenty-five-thousand-rupee exchange bonus, a corporate discount, and a special zero point nine nine percent finance scheme via Maruti Suzuki Finance. Lead with the finance rate for first-time buyers and the exchange bonus for repeat customers.",
+      "checkpoints": [
+        {
+          "atSec": 20,
+          "type": "mcq",
+          "q": "What is the special MSFL finance rate this festive season?",
+          "options": ["3.99%", "1.99%", "0.99%", "Zero interest"],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "slide": {
+        "title": "How to Apply the Offers",
+        "bullets": [
+          "Offers are stackable but require approval in DMS",
+          "Exchange bonus needs valid RC + Form 29/30",
+          "Corporate discount caps at ₹5,000 per booking",
+          "All offers expire 30 November 2026"
+        ]
+      },
+      "script": "All four offers are stackable, but you must apply each one in the dealer management system. The exchange bonus requires a valid registration certificate and Form 29 and 30 from the customer. The corporate discount is capped at five thousand rupees regardless of company tier. Every offer expires on the thirtieth of November. That brings us to the end of this short brief.",
+      "checkpoints": [
+        {
+          "atSec": 18,
+          "type": "attentiveness",
+          "q": "Still with me? Tap Yes to wrap up."
+        }
+      ]
+    }
+  ],
+  "proctoring": {
+    "thresholds": {
+      "lookAwaySeconds": 3,
+      "headYawDeg": 30,
+      "gazeYawDeg": 25,
+      "noFaceSeconds": 2,
+      "maxMultiFace": 1
+    }
+  },
+  "faq": [
+    {
+      "q": "What is the festive finance rate?",
+      "keywords": ["finance", "rate", "interest", "msfl"],
+      "a": "The special festive finance rate from Maruti Suzuki Finance is 0.99 percent."
+    },
+    {
+      "q": "What is the exchange bonus?",
+      "keywords": ["exchange", "bonus", "old car"],
+      "a": "Exchange bonus is twenty-five thousand rupees, applicable on any car, any make."
+    },
+    {
+      "q": "When do the festive offers expire?",
+      "keywords": ["expire", "valid", "till", "deadline", "last date"],
+      "a": "All festive offers expire on the 30th of November 2026."
+    }
+  ]
+}
